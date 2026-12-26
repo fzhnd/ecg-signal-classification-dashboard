@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+PyWavelets
+scikit-learn
+xgboost
+streamlit
+plotly
